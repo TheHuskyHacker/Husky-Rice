@@ -20,7 +20,8 @@ A dark, terminal-heavy desktop rice for Kali Linux (XFCE) themed around **The Hu
 ## Screenshots
 
 <!-- Add your screenshots here -->
-![Husky Hacker Rice](screenshots/desktop.png)
+<img width="1917" height="1005" alt="image" src="https://github.com/user-attachments/assets/95ffe685-0749-4911-94a9-a7acc13da777" />
+
 
 ## What's Included
 
