@@ -39,7 +39,7 @@ A dark, terminal-heavy desktop rice for Kali Linux (XFCE) themed around **The Hu
 ## Install
 
 ```bash
-git clone https://github.com/TheHuskyHacker/husky-rice.git
+git clone https://github.com/TheHuskyHacker/Husky-Rice.git
 cd husky-rice
 chmod +x setup.sh
 ./setup.sh
