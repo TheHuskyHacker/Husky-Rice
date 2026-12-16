@@ -128,6 +128,53 @@ husky-rice/
 - **Aliases** — add your own to the `ALIASES` block in `setup.sh` before running, or directly to `~/.zshrc` after
 - **Monster quote** — edit the last line of `fastfetch/husky.txt` to change the tagline
 
+## Terminal Color Customization
+
+### XFCE Terminal — Husky Blue Palette
+
+```bash
+mkdir -p ~/.config/xfce4/terminal
+
+cat > ~/.config/xfce4/terminal/terminalrc << 'EOF'
+[Configuration]
+ColorForeground=#d8dee9
+ColorBackground=#0a0e14
+ColorCursor=#4fc3f7
+ColorPalette=#1a1a2e;#ff5555;#50fa7b;#f1fa8c;#4fc3f7;#bd93f9;#8be9fd;#d8dee9;#44475a;#ff6e6e;#69ff94;#ffffa5;#82d8ff;#d6acff;#a4ffff;#ffffff
+ColorUseTheme=FALSE
+EOF
+```
+
+### ZSH Syntax Highlighting — Commands in Blue
+
+```bash
+sudo apt install -y zsh-syntax-highlighting
+echo 'source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh' >> ~/.zshrc
+echo 'ZSH_HIGHLIGHT_STYLES[command]="fg=blue,bold"' >> ~/.zshrc
+echo 'ZSH_HIGHLIGHT_STYLES[alias]="fg=blue,bold"' >> ~/.zshrc
+echo 'ZSH_HIGHLIGHT_STYLES[builtin]="fg=cyan,bold"' >> ~/.zshrc
+echo 'ZSH_HIGHLIGHT_STYLES[function]="fg=blue"' >> ~/.zshrc
+echo 'ZSH_HIGHLIGHT_STYLES[path]="fg=white,underline"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+### Colored Output Wrappers
+
+Add to `~/.zshrc` to wrap specific tool output in Husky blue:
+
+```bash
+husky_wrap() {
+    "$@" 2>&1 | while IFS= read -r line; do
+        printf '\033[1;34m%s\033[0m\n' "$line"
+    done
+}
+
+alias bloodhound-cli-go='husky_wrap /opt/tools/bloodhound-cli-go/bloodhound-cli'
+alias rustscan='husky_wrap /usr/bin/rustscan'
+alias autorecon='husky_wrap autorecon'
+```
+
+
 ## Author
 
 **Aaron Gaddis** — [@TheHuskyHacker](https://github.com/TheHuskyHacker)
