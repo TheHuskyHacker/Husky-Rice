@@ -169,9 +169,47 @@ husky_wrap() {
     done
 }
 
-alias bloodhound-cli-go='husky_wrap /opt/tools/bloodhound-cli-go/bloodhound-cli'
+# Recon
 alias rustscan='husky_wrap /usr/bin/rustscan'
 alias autorecon='husky_wrap autorecon'
+alias whatweb='husky_wrap whatweb'
+alias wpscan='husky_wrap wpscan'
+alias gobuster='husky_wrap gobuster'
+alias feroxbuster='husky_wrap feroxbuster'
+alias enum4linux-ng='husky_wrap enum4linux-ng'
+
+# Exploitation
+alias searchsploit='husky_wrap searchsploit'
+alias sqlmap='husky_wrap sqlmap'
+alias hydra='husky_wrap hydra'
+alias crackmapexec='husky_wrap crackmapexec'
+alias netexec='husky_wrap netexec'
+alias kerbrute='husky_wrap kerbrute'
+
+# AD Tools
+alias bloodhound-cli-go='husky_wrap /opt/tools/bloodhound-cli-go/bloodhound-cli'
+alias impacket-psexec='husky_wrap impacket-psexec'
+alias impacket-wmiexec='husky_wrap impacket-wmiexec'
+alias impacket-GetUserSPNs='husky_wrap impacket-GetUserSPNs'
+alias impacket-GetNPUsers='husky_wrap impacket-GetNPUsers'
+alias impacket-secretsdump='husky_wrap impacket-secretsdump'
+alias impacket-ntlmrelayx='husky_wrap impacket-ntlmrelayx'
+alias evil-winrm='husky_wrap evil-winrm'
+
+# Privesc Enum
+alias linpeas='husky_wrap linpeas'
+alias winpeas='husky_wrap winpeas'
+
+# Pivoting
+alias chisel='husky_wrap chisel'
+alias ligolo-proxy='husky_wrap ligolo-proxy'
+alias sshuttle='husky_wrap sshuttle'
+
+# Husky Custom Tools
+alias husky-privesc='husky_wrap /opt/tools/husky-privesc/husky-privesc.sh'
+alias husky-ad='husky_wrap /opt/tools/HuskyAD/husky-ad.sh'
+alias adchain='husky_wrap /opt/tools/ADchain/adchain.py'
+alias rev-shell-gen='husky_wrap /opt/tools/rev-shell-generator/rev-shell-generator.sh'
 ```
 
 
